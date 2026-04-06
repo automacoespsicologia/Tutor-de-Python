@@ -20,6 +20,7 @@ for i in range(3):
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('editor');
+  const [code, setCode] = useState(SAMPLE_CODE);
 
   return (
     <div className="bg-[#0e0e0e] text-[#ffffff] min-h-screen flex flex-col md:flex-row overflow-hidden font-sans">
@@ -99,7 +100,7 @@ export default function App() {
             </button>
           </div>
           
-          <CodeEditor code={SAMPLE_CODE} />
+          <CodeEditor code={code} setCode={setCode} />
           
           {/* Mobile Run Button */}
           <button className="md:hidden w-full py-3 bg-[#81ecff]/10 border border-[#81ecff] text-[#81ecff] font-bold text-sm rounded-lg flex items-center justify-center gap-2">

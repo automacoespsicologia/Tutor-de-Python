@@ -105,6 +105,18 @@ export function TokenTooltip({ isOpen, x, y, tokenData, onClose }: TooltipProps)
             </pre>
           </div>
           
+          {tokenData.example && (
+            <div className="bg-[#0e0e0e] p-5 rounded-xl border border-white/5">
+              <div className="flex items-center gap-2 mb-3">
+                <span className="material-symbols-outlined text-[#81ecff] text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>lightbulb</span>
+                <span className="text-[10px] uppercase font-bold tracking-widest text-[#adaaaa]">Exemplo Prático</span>
+              </div>
+              <pre className="font-mono text-sm leading-tight text-[#81ecff] whitespace-pre-wrap">
+                {tokenData.example}
+              </pre>
+            </div>
+          )}
+          
           <button 
             className="w-full h-14 bg-transparent border border-[#81ecff] text-[#81ecff] font-bold rounded-xl flex items-center justify-center gap-2 hover:bg-[#81ecff]/10 transition-all filament-glow active:scale-95 duration-150"
             onClick={() => console.log('Open doc:', tokenData.doc_id)}
@@ -138,11 +150,21 @@ export function TokenTooltip({ isOpen, x, y, tokenData, onClose }: TooltipProps)
           {tokenData.def}
         </p>
         
-        <div className="bg-black/40 rounded p-3 mb-4 border border-white/5">
+        <div className="bg-black/40 rounded p-3 mb-3 border border-white/5">
+          <div className="text-[9px] uppercase text-[#adaaaa] font-bold mb-1 tracking-widest">Sintaxe</div>
           <code className="text-[11px] block whitespace-pre-wrap text-[#00ffab] font-mono">
             {tokenData.syntax}
           </code>
         </div>
+        
+        {tokenData.example && (
+          <div className="bg-[#81ecff]/5 rounded p-3 mb-4 border border-[#81ecff]/10">
+            <div className="text-[9px] uppercase text-[#81ecff] font-bold mb-1 tracking-widest">Exemplo</div>
+            <code className="text-[11px] block whitespace-pre-wrap text-white font-mono">
+              {tokenData.example}
+            </code>
+          </div>
+        )}
         
         <button 
           className="w-full py-2 bg-[#81ecff] text-[#003840] font-bold text-[10px] uppercase tracking-widest rounded shadow-[0_0_15px_rgba(129,236,255,0.2)] hover:shadow-[0_0_25px_rgba(129,236,255,0.4)] hover:brightness-110 transition-all"

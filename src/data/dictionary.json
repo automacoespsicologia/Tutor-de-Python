@@ -3,17 +3,86 @@
     "variable": {
       "title": "Variável Customizada",
       "def": "Funciona como uma caixa etiquetada onde você guarda uma informação para usar depois. O nome da etiqueta (variável) ajuda você a lembrar o que tem dentro da caixa.",
-      "syntax": "nome_da_variavel = valor"
+      "syntax": "nome_da_variavel = valor",
+      "example": "minha_idade = 18",
+      "doc_id": ""
+    },
+    "module": {
+      "title": "Módulo / Biblioteca",
+      "def": "É um pacote de código externo que você traz para o seu programa para usar ferramentas prontas, em vez de ter que programá-las do zero.",
+      "syntax": "import modulo",
+      "example": "import os",
+      "doc_id": "doc_module"
+    },
+    "attribute": {
+      "title": "Propriedade / Submódulo",
+      "def": "Representa uma característica específica ou uma ferramenta menor que pertence a um objeto (ou módulo) maior. Geralmente identificado pelo ponto (.) antes dele.",
+      "syntax": "objeto.atributo",
+      "example": "os.path",
+      "doc_id": "doc_attribute"
+    },
+    "parameter": {
+      "title": "Parâmetro (Argumento)",
+      "def": "Funciona como uma 'porta de entrada' para uma função. É a variável interna que recebe a informação externa que a função precisa para trabalhar.",
+      "syntax": "def funcao(parametro):",
+      "example": "def organizar(caminho):",
+      "doc_id": "doc_parameter"
     },
     "function": {
       "title": "Função/Método Customizado",
       "def": "É como uma receita de bolo: um conjunto de instruções agrupadas sob um nome. Quando você 'chama' esse nome, o programa executa todas as instruções da receita de uma vez.",
-      "syntax": "nome_da_funcao(argumentos)"
+      "syntax": "nome_da_funcao(argumentos)",
+      "example": "def exibir_menu():\n    print('Menu')",
+      "doc_id": ""
     },
     "class": {
       "title": "Classe Customizada",
       "def": "Atua como uma planta baixa de uma casa. Ela define a estrutura e os comportamentos que os objetos (as casas construídas a partir da planta) terão.",
-      "syntax": "class NomeDaClasse:"
+      "syntax": "class NomeDaClasse:",
+      "example": "class Carro:\n    pass",
+      "doc_id": ""
+    },
+    "string": {
+      "title": "Texto (String)",
+      "def": "Representa uma sequência de caracteres (um texto literal). Eles são sempre criados usando aspas simples (') ou duplas (\").",
+      "syntax": "'texto aqui' ou \"texto aqui\"",
+      "example": "nome = \"Pythonista\"",
+      "doc_id": "doc_str"
+    },
+    "number": {
+      "title": "Número",
+      "def": "Representa um valor numérico literal. Pode ser um número inteiro (int) ou decimal (float, que usa ponto).",
+      "syntax": "42 ou 3.14",
+      "example": "idade = 18",
+      "doc_id": "doc_int"
+    },
+    "comment": {
+      "title": "Comentário",
+      "def": "São anotações no código feitas para humanos lerem. O computador simplesmente as ignora na hora de executar o programa.",
+      "syntax": "# seu comentário aqui",
+      "example": "# Calcula o troco do cliente",
+      "doc_id": "doc_comment"
+    },
+    "builtin": {
+      "title": "Função Nativa (Built-in)",
+      "def": "Uma funcionalidade poderosa que já vem 'embutida' pronta para uso no Python. Você não precisa criá-la ou importá-la.",
+      "syntax": "nome_da_funcao()",
+      "example": "tamanho = len([1, 2, 3])",
+      "doc_id": "doc_builtins"
+    },
+    "operator": {
+      "title": "Operador",
+      "def": "Símbolos usados para realizar operações matemáticas, atribuições ou de comparação de lógica e valores.",
+      "syntax": "a + b",
+      "example": "total = 10 + 5",
+      "doc_id": "doc_operator"
+    },
+    "punctuation": {
+      "title": "Pontuação / Delimitador",
+      "def": "Elementos gramaticais estruturais que o Python usa para separar listas, organizar precedência matemática ou delimitar escopos de código.",
+      "syntax": "(, ), [, ], :, ,",
+      "example": "numeros = [1, 2]",
+      "doc_id": ""
     }
   },
   "tokens": [
@@ -54,7 +123,6 @@
     { "id": "yield", "title": "Produzir (yield)", "def": "Transforma uma função em um gerador. Ela pausa, entrega um valor e continua de onde parou na próxima vez que for chamada.", "syntax": "yield valor", "example": "def contar_ate_3():\n    yield 1\n    yield 2\n    yield 3", "doc_id": "doc_yield" },
     { "id": "match", "title": "Correspondência de Padrões (match)", "def": "Compara um valor contra vários padrões diferentes (como um 'switch/case' turbinado).", "syntax": "match variavel:", "example": "match status:\n    case 200:\n        print('OK')", "doc_id": "doc_match" },
     { "id": "case", "title": "Caso de Padrão (case)", "def": "Define um dos padrões a serem testados dentro de um bloco 'match'.", "syntax": "case padrao:", "example": "case 404:\n    print('Não encontrado')", "doc_id": "doc_case" },
-    { "id": "type", "title": "Tipo (type keyword)", "def": "Usado para criar aliases de tipos (Type Aliases) de forma mais clara em versões recentes do Python.", "syntax": "type NomeAlias = TipoReal", "example": "type ListaDeNumeros = list[int]", "doc_id": "doc_type" },
     { "id": "+", "title": "Adição (+)", "def": "Soma dois números ou junta (concatena) dois textos/listas.", "syntax": "a + b", "example": "total = 5 + 3", "doc_id": "doc__" },
     { "id": "-", "title": "Subtração (-)", "def": "Subtrai o segundo número do primeiro.", "syntax": "a - b", "example": "troco = 10 - 2", "doc_id": "doc__" },
     { "id": "*", "title": "Multiplicação (*)", "def": "Multiplica dois números ou repete um texto/lista várias vezes.", "syntax": "a * b", "example": "dobro = 5 * 2", "doc_id": "doc__" },
